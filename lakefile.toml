@@ -1,0 +1,12 @@
+name = "graphpaths"
+version = "0.1.0"
+description = "Directed graph walks in Lean 4: a small walk API with concatenation and reachability lemmas."
+license = "MIT"
+keywords = ["graph", "walk", "reachability"]
+defaultTargets = ["GraphPaths"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "GraphPaths"
